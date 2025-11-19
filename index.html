@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games - HTML & JS Games Collection</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .games-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            width: 100%;
+            padding: 20px;
+        }
+
+        .game-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .game-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .game-card h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        .game-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .play-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+            width: 100%;
+        }
+
+        .play-button:hover {
+            opacity: 0.9;
+        }
+
+        .coming-soon {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .coming-soon:hover {
+            opacity: 1;
+        }
+
+        footer {
+            margin-top: 50px;
+            color: white;
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .games-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎮 Games Collection</h1>
+        <p class="subtitle">HTML & JavaScript Games</p>
+    </header>
+
+    <div class="games-container">
+        <div class="game-card">
+            <h2>🎯 Memory Match</h2>
+            <p>Test your memory by matching pairs of cards. How fast can you complete the game?</p>
+            <button class="play-button" onclick="window.location.href='memory-match.html'">Play Now</button>
+        </div>
+
+        <div class="game-card">
+            <h2>🐍 Snake Game</h2>
+            <p>Classic snake game. Eat the food, grow longer, and avoid hitting the walls or yourself!</p>
+            <button class="play-button coming-soon" disabled>Coming Soon</button>
+        </div>
+
+        <div class="game-card">
+            <h2>🎲 Tic Tac Toe</h2>
+            <p>Play the classic Tic Tac Toe game against a friend or computer. Get three in a row to win!</p>
+            <button class="play-button coming-soon" disabled>Coming Soon</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Games Collection | Open Source</p>
+    </footer>
+</body>
+</html>
